@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+dataset/
+model.yml
+Thumbs.db
